@@ -95,7 +95,7 @@ function useItem(){if(state!=='race'||!player.item||paused)return;const it=playe
  flash=it.icon+' '+it.label+'!';flashT=1.4;}
 // ---------- update ----------
 function update(dt){if(paused)return;
- if(state==='grid'){countdown-=dt;if(countdown<=0){state='race';flash='GO!';flashT=1;jingle([523,659,784]);}return;}
+ if(state==='grid'){countdown-=dt;if(countdown<=0){state='race';flash='GO! GO! GO!';flashT=1;jingle([523,659,784]);}return;}
  if(state!=='race')return;raceTime+=dt;if(flashT>0)flashT-=dt;
  const seg=findSeg(player.z),speedPct=player.speed/MAX_SPEED,dx=dt*2.1*speedPct,startZ=player.z;
  const steer=(keys.KeyA||keys.ArrowLeft?-1:0)+(keys.KeyD||keys.ArrowRight?1:0);
